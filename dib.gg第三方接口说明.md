@@ -1,4 +1,4 @@
-###  接口地址：api.dib.gg
+###  接口地址：api.dib.gg/v1/
 <table>
 <thead>
 <tr>
