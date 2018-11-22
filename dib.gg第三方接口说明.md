@@ -214,12 +214,13 @@ time:当前时间戳</td>
 <td>string</td>
 <td>
 json字符串<br>
-示例格式：<br>  <code>{"steamuid":76561198098383554,"items"[{"E030603":1}],"sign":"956d1ae2fcec72922ea78ce47990841e","time":1542451069}</code>
+示例格式：<br>  <code>{"steamuid":76561198098383554,"items":[{"E030603":1}],"sign":"7183e99ce3202c19397447cbfaa826d7","time":1542856855,"flag_code":"123"}</code>
 <br>
 steamuid： 要索要人的steamuiduid<br>
 items: 要索要的装备信息，E开头,数字前两位为装备大类 之后两位为装备小类，最后两位是装备等级,冒号后面为装备的数量<br>
 sign 为加密标识，算法为 md5(items属性的key:value字典排序拼接+ak+当前时间戳)<br>
 time:当前时间戳<br>
+flag_code:订单标识码，当订单成功或失败，用于回调验证
 </td>
 </tr>
 <tr>
@@ -260,12 +261,13 @@ time:当前时间戳<br>
 <td>string</td>
 <td>
 json字符串<br>
-示例格式：<br>  <code>{"steamuid":76561198098383554,"items":[{"E030603":2}],"time":1542451069,"sign":"40c4c14b0631721ac0c9e5aa77ae0eff"}</code>
+示例格式：<br>  <code>{"steamuid":76561198098383554,"items":[{"E030603":2}],"time":1542451069,"sign":"40c4c14b0631721ac0c9e5aa77ae0eff","flag_code":"123"}</code>
 <br>
 steamuid： 要赠送人的steamuid<br>
 items: 要赠送的装备信息，E开头,数字前两位为装备大类 之后两位为装备小类，最后两位是装备等级,冒号后面为装备的数量<br>
 sign 为加密标识，算法为 md5(items属性的key:value字典排序拼接+ak+当前时间戳)<br>
 time:当前时间戳<br>
+flag_code:订单标识码，当订单成功或失败，用于回调验证
 </td>
 </tr>
 <tr>
