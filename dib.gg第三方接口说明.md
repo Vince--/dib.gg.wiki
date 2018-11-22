@@ -1,8 +1,43 @@
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td>从服务器取出资源（一项或多项）。</td>
+<tr>
+<td>POST</td>
+<td>在服务器新建一个资源。</td>
+<tr>
+<td>PUT</td>
+<td>在服务器更新资源（客户端提供改变后的完整资源）。</td>
+<tr>
+<td>PATCH</td>
+<td>在服务器更新资源（客户端提供改变的属性）。</td>
+<tr>
+<td>DELETE</td>
+<td>从服务器删除资源。</td>
+<tr>
+</tbody>
+</table>
+<br>
+【错误处理】
+如果状态码是4xx，就应该向用户返回出错信息。一般来说，返回的信息中将error作为键名，出错信息作为键值即可。<br>
+<code>
+{
+    error: "Invalid API key"
+}
+</code>
+<br><br>
 ###  接口地址：api.dib.gg/v1/
 <table>
 <thead>
 <tr>
-<th>接口名称/th>
+<th>接口名称</th>
 <th>请求方法</th>
 <th>类型</th>
 <th>描述</th>
@@ -30,7 +65,7 @@
 </table>
 
 <br/>
-<a id="/open/userEquip" class="anchor" href="#/open/userEquip" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="25" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>POST /open/userEquip 获取装备信息</h4>
+<a id="/open/userEquip" class="anchor" href="#/open/userEquip" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="25" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>GET /open/userEquip 获取装备信息</h4>
 <p>请求参数:</p>
 <table>
 <thead>
