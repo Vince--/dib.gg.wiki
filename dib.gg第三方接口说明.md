@@ -173,7 +173,7 @@ time:当前时间戳</td>
 {
     "code": 0,
     "data": {
-        "currentPage": 1,
+        "currentPage": "1",
         "totalPage": 1,
         "data": [
             {
@@ -184,9 +184,12 @@ time:当前时间戳</td>
                 "point": "200.00",
                 "price": "300.00",
                 "max_level": 3,
-                "img": "www.webapi.com//uploads/equips/_0007_M46.png",
-                "equip_parent": [],
-                "num": 0,
+                "img": "http://api.dib.gg/uploads/equips/_0007_M46.png",
+                "equip_parent": {
+                    "name": "手枪",
+                    "image": "http://api.dib.gg/uploads/equips/_0007_M46.png"
+                },
+                "num": 2,
                 "frozen_num": 0
             }
         ]
