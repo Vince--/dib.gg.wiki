@@ -47,7 +47,7 @@
 <tr>
 <td>获取装备信息</td>
 <td><a href="#/open/userEquip">GET /open/userEquip</a></td>
-<td>POST</td>
+<td>GET</td>
 <td>获取装备信息</td>
 <tr>
 <tr>
